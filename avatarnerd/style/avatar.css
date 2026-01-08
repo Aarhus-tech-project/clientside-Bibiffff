@@ -1,0 +1,83 @@
+/* Container fylder mere af skærmen */
+.container {
+    width: 95%;
+    margin: 0 auto;
+}
+
+
+.container-box {
+    width: 100%;
+}
+
+/* H1 */
+h1 {
+    width: 100%;
+    margin: 0 0 1.5% 0;
+
+}
+
+/* Wiki layout */
+.wiki-layout {
+    display: flex;
+    width: 100%;
+    gap: 3%;
+    align-items: flex-start;
+}
+
+/* Infobox bredere */
+.infobox {
+    width: 32%;
+    border: 1px solid #ccc;
+    padding: 2.5%;
+    box-sizing: border-box;
+}
+
+/* Wiki content endnu bredere */
+.wiki-content {
+    width: 68%;
+}
+
+/* Sections */
+.wiki-content section {
+    margin-bottom: 3%;
+}
+
+.wiki-content h2 {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 0.8%;
+    margin-bottom: 1%;
+}
+
+
+/* Avatar image */
+.img-avatar {
+    width: 100%;
+}
+
+/* Avatar list */
+.avatar-list {
+    width: 100%;
+    margin-left: 5%;
+    gap: 3%;
+}
+
+.aside-li {
+    padding: 2%;
+    
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+    .container {
+        width: 98%;
+    }
+
+    .wiki-layout {
+        flex-direction: column;
+    }
+
+    .infobox,
+    .wiki-content {
+        width: 100%;
+    }
+}

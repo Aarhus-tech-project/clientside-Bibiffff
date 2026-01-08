@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* NAV */
+.navbar {  
+    display: flex;  
+    justify-content: center;  
+    background-color: #333;
+}
+
+.navbar a {  
+    color: white;  
+    display: flex;
+    justify-content: space-between;
+    padding: 2%;
+    text-decoration: none;  
+    text-align: center;
+}
+
+/* BACKGROUND */
+.bg {
+    background-image: url("../img/background/znm0gkwigs381.png");
+    background-size: cover;
+    background-position: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 3%;
+    width: 100%;
+}
+
+/* CONTENT BOX – GØR DEN BREDERE */
+.container-box {
+    display: flex;
+    flex-direction: column; /* VIGTIG */
+    padding: 2%;
+    color: white;
+    background-color: #000000cc;
+
+    width: 95%;          /* 🔥 før 70% */
+    max-width: 1600px;   /* wiki-style max bredde */
+}
+
+/* HERO IMAGE */
+.hero img {
+    object-fit: contain;
+    width: 100%;
+    display: block;
+}
